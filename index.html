@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+  <h1>🌡️ Simple Temperature Converter</h1>
+  <p>Enter a temperature in Celsius, and see it converted to Fahrenheit.</p>
+
+  <script>
+    // Prompt user to enter temperature in Celsius
+    let celsius = prompt("Enter temperature in Celsius:");
+
+    // Convert Celsius to Fahrenheit
+    let fahrenheit = (celsius * 9/5) + 32;
+
+    // Display the result on the webpage
+    document.write("<h2>" + celsius + "°C is equal to " + fahrenheit + "°F</h2>");
+  </script>
+
+</body>
+</html>
